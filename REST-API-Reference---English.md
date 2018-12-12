@@ -1,14 +1,15 @@
 # REST_API_Reference
 
- 1、the market interface  
- 2、the depth interface   
- 3、the latest transaction record interface   
- 4、K-line interface  
- 5、the transaction to the information interface 
+ 1、ticker  
+ 2、the market price  
+ 3、the market depth    
+ 4、the latest transaction record     
+ 5、K-line   
+ 6、the transaction to the information   
 
 
-## 1、the market interface
-### Request(mode 1)
+## 1、ticker
+### Request
 GET https://www.purcow.io/api/v1/tickers  
 ### Response 
 ``` 
@@ -43,7 +44,9 @@ low: the lowest price in the last 24 hours
 sell: sell one price  
 vol: Last 24 hours volume  
 
-###  Request(mode 2)
+
+## 2、the market price
+###  Request
 GET https://www.purcow.io/api/v1/ticker?symbol=ltc_btc  
 ###  Response 
 ``` 
@@ -69,7 +72,7 @@ low: the lowest price in the last 24 hours
 sell: sell one price    
 vol: Last 24 hours volume    
 
-## 2、the depth interface 
+## 3、the depth api   
 ###  Request
 GET https://www.purcow.io/api/v1/depth?symbol=ltc_btc&size=20  
 ### Response 
@@ -104,7 +107,7 @@ Asks : seller depth [[price, quantity], ···]
 Bids : buyer depth [[price, quantity], ···]  
 
 
-## 3、the latest transaction record interface
+## 4、the latest transaction record  
 
 ###  Request
 GET https://www.purcow.io/api/v1/trades?symbol=ltc_btc&size=50   
@@ -139,7 +142,7 @@ price: transaction price
 amount: number of transactions  
 side: buy/sell (transaction direction)  
 
-## 4、the K line interface 
+## 5、the K line   
  the period is one minute, returning the latest K line data in descending order of time
 
 ### Request
@@ -178,7 +181,7 @@ GET https://www.purcow.io/api/v1/kline?symbol=ltc_btc&type=1min&size=100
 ]
 ```
 
-## 5、Transaction to information interface  
+## 6、transaction to information  
 
 
 ### Request
@@ -212,6 +215,5 @@ baseAsset: base currency
 baseAssetPrecision: base currency precision  
 quoteAsset: quoted currency  
 quoteAssetPrecision: Pricing Currency Accuracy  
-
 
 
