@@ -1,13 +1,17 @@
 # REST_API_Reference
 
- 1、the market interface 
- 2、the depth interface 
- 3、the latest transaction record interface 
- 4、K-line interface 
+ 1、the market interface  
+ 2、the depth interface   
+ 3、the latest transaction record interface   
+ 4、K-line interface  
  5、the transaction to the information interface 
 
-# Request
-GET https://www.sample.com/api/v1/tickers # Response
+
+## 1、the market interface
+### # Request
+GET https://www.purcow.io/api/v1/tickers  
+### # Response 
+``` 
 {
 "timestamp":"1514736000000", "ticker":[{
 "symbol": "ltc_btc",
@@ -26,5 +30,4 @@ GET https://www.sample.com/api/v1/tickers # Response
 "sell": "7740.2934"
 }]
 }
-
-
+```
