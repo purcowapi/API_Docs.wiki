@@ -107,7 +107,7 @@ Bids : buyer depth [[price, quantity], ···]
 ## 3、the latest transaction record interface
 
 ###  Request
-GET https://www.purcow/api/v1/trades?symbol=ltc_btc&size=50   
+GET https://www.purcow.io/api/v1/trades?symbol=ltc_btc&size=50   
 ###  Response
 
 ```
@@ -143,7 +143,7 @@ side: buy/sell (transaction direction)
  the period is one minute, returning the latest K line data in descending order of time
 
 ### Request
-GET https://www.sample.com/api/v1/kline?symbol=ltc_btc&type=1min&size=100
+GET https://www.purcow.io/api/v1/kline?symbol=ltc_btc&type=1min&size=100
 ### Response
 ```
 [
@@ -182,7 +182,7 @@ GET https://www.sample.com/api/v1/kline?symbol=ltc_btc&type=1min&size=100
 
 
 ### Request
-GET https://www.sample.com/api/v1/exchangeInfo
+GET https://www.purcow.io/api/v1/exchangeInfo
 ### Response
 ```
 [
@@ -206,12 +206,12 @@ GET https://www.sample.com/api/v1/exchangeInfo
 ```
 
 ### Return value description
-symbol: transaction pair
-status: transaction pair status
-baseAsset: base currency
-baseAssetPrecision: base currency precision
-quoteAsset: quoted currency
-quoteAssetPrecision: Pricing Currency Accuracy
+symbol: transaction pair  
+status: transaction pair status  
+baseAsset: base currency  
+baseAssetPrecision: base currency precision  
+quoteAsset: quoted currency  
+quoteAssetPrecision: Pricing Currency Accuracy  
 
 
 
