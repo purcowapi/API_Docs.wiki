@@ -47,7 +47,7 @@ vol: Last 24 hours volume
 
 ## 2、the market price
 ###  Request
-GET https://www.purcow.io/api/v1/ticker?symbol=ltc_btc  
+GET https://www.purcow.io/api/v1/tickers?symbol=ltc_btc  
 
  **parm：**  
 
