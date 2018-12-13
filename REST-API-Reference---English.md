@@ -48,6 +48,13 @@ vol: Last 24 hours volume
 ## 2、the market price
 ###  Request
 GET https://www.purcow.io/api/v1/ticker?symbol=ltc_btc  
+
+ **parm：**  
+
+| name | description |
+|---|--|
+| symbol   | symbol name |
+
 ###  Response 
 ``` 
 {
@@ -111,6 +118,12 @@ Bids : buyer depth [[price, quantity], ···]
 
 ###  Request
 GET https://www.purcow.io/api/v1/trades?symbol=ltc_btc&size=50   
+ **parm：**  
+
+| name | description |
+|---|--|
+| symbol   | symbol name |
+| size   | symbol name |
 ###  Response
 
 ```
@@ -215,5 +228,3 @@ baseAsset: base currency
 baseAssetPrecision: base currency precision  
 quoteAsset: quoted currency  
 quoteAssetPrecision: Pricing Currency Accuracy  
-
-
