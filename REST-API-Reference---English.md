@@ -82,6 +82,13 @@ vol: Last 24 hours volume
 ## 3、the depth api   
 ###  Request
 GET https://www.purcow.io/api/v1/depth?symbol=ltc_btc&size=20  
+ **parm：**  
+
+| name | description |
+|---|--|
+| symbol   | symbol name |
+| size   | list amount |
+
 ### Response 
 Response data: 
 1)Buyer depth (price + quantity) (sorted by price in descending order, the first one is to buy one)  
@@ -123,7 +130,8 @@ GET https://www.purcow.io/api/v1/trades?symbol=ltc_btc&size=50
 | name | description |
 |---|--|
 | symbol   | symbol name |
-| size   | symbol name |
+| size   | list amount |
+
 ###  Response
 
 ```
@@ -160,6 +168,14 @@ side: buy/sell (transaction direction)
 
 ### Request
 GET https://www.purcow.io/api/v1/kline?symbol=ltc_btc&type=1min&size=100
+ **parm：**  
+
+| name | description |
+|---|--|
+| symbol   | symbol name |
+| size   | list amount |
+| type   | kline type |
+
 ### Response
 ```
 [
