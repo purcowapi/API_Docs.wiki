@@ -124,7 +124,8 @@ Bids : buyer depth [[price, quantity], ···]
 ## 4、the latest transaction record  
 
 ###  Request
-GET https://www.purcow.io/api/v1/trades?symbol=ltc_btc&size=50   
+GET https://www.purcow.io/api/v1/trades?symbol=ltc_btc&size=50 
+  
  **parm：**  
 
 | name | description |
@@ -167,7 +168,7 @@ side: buy/sell (transaction direction)
  the period is one minute, returning the latest K line data in descending order of time
 
 ### Request
-GET https://www.purcow.io/api/v1/kline?symbol=ltc_btc&type=1min&size=100
+GET https://www.purcow.io/api/v1/kline?symbol=ltc_btc&type=1min&size=100  
  **parm：**  
 
 | name | description |
